@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janta Mobile Repairing Center</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0066ff,#00aaff);
+    color:#fff;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:#fff;
+    color:#0066ff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#0066ff;
+}
+
+.rating{
+    text-align:center;
+}
+
+.stars{
+    font-size:35px;
+    color:gold;
+}
+
+.contact{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+iframe{
+    width:100%;
+    height:350px;
+    border:none;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Janta Mobile Repairing Center</h1>
+<p>Fast • Trusted • Professional Mobile Repair Services</p>
+
+<a class="btn" href="tel:+91XXXXXXXXXX">📞 Call Now</a>
+</header>
+
+<section>
+
+<h2 style="text-align:center;margin-bottom:30px;">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📱 Screen Replacement</h3>
+<p>Original quality display replacement.</p>
+</div>
+
+<div class="card">
+<h3>🔋 Battery Replacement</h3>
+<p>Fast battery replacement service.</p>
+</div>
+
+<div class="card">
+<h3>💧 Water Damage Repair</h3>
+<p>Complete diagnostics and repair.</p>
+</div>
+
+<div class="card">
+<h3>⚙ Software Solutions</h3>
+<p>Unlocking, flashing and updates.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="rating">
+
+<h2>Customer Rating</h2>
+
+<div class="stars">★★★★★</div>
+
+<p>4.9 / 5 Customer Satisfaction</p>
+
+</section>
+
+<section>
+
+<div class="contact">
+
+<h2>Visit Our Shop</h2>
+
+<p><strong>Address</strong></p>
+
+<p>
+Janta Mobile Repairing Center<br>
+Rohi Plaza, Ground Floor<br>
+Shop No. 48A<br>
+Vadrakarpuram
+</p>
+
+<br>
+
+<p><strong>Business Hours</strong></p>
+
+<p>9:00 AM – 10:00 PM (Daily)</p>
+
+<br>
+
+<p><strong>Phone</strong></p>
+
+<p>+91-XXXXXXXXXX</p>
+
+<h3 style="margin-top:30px;">📍 Google Maps</h3>
+
+<iframe
+src="https://www.google.com/maps/embed?pb="
+allowfullscreen
+loading="lazy">
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Janta Mobile Repairing Center
+
+</footer>
+
+</body>
+</html>
